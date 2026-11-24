@@ -1,251 +1,359 @@
 <!doctype html>
-<html lang="en" data-theme="dark">
+<html lang="en">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Gomu — Learn Japanese by Watching</title>
-<meta name="description" content="Gomu turns real Japanese video into a language lesson. Tap any word, save it, and review with spaced repetition — matched to your JLPT level. Available on the App Store.">
-<link rel="icon" href="/logo.png">
-<link rel="stylesheet" href="/css/style.css">
+<title>Gomu — Learn Japanese by Scrolling</title>
+<meta name="description" content="Gomu turns real Japanese anime, movies, dramas and podcasts into lessons. Tap any word, save it, and review it before you forget — matched to your JLPT level, N5 to N1.">
+<meta name="theme-color" content="#FCFBFF">
+<meta property="og:title" content="Gomu — Learn Japanese by Scrolling">
+<meta property="og:description" content="Tiny clips, real Japanese. Tap any word, keep it forever.">
+<meta property="og:image" content="/apple-touch-icon.png">
+<link rel="icon" href="/favicon.png">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="preload" as="image" href="/video/hero-demo.webp?v=20261124120323" type="image/webp">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="/css/style.css?v=20261124112433">
+<script>document.documentElement.classList.add('js')</script>
 </head>
 <body>
 
-<header class="scrubber">
-  <div class="wrap scrubber-top">
-    <a class="brand" href="/">
-      <img src="/logo.png" alt="Gomu">
-      <span>Gomu</span>
-    </a>
-    <div style="display:flex; align-items:center; gap:12px;">
-      <a class="badge-btn" href="https://play.google.com/store/apps/details?id=com.theapplicationcompany.gomu" aria-label="Get it on Google Play">
-        <img src="/google-play-badge.png" alt="Get it on Google Play">
-      </a>
-      <a class="badge-btn appstore" href="https://apps.apple.com/app/id6814856077" aria-label="Download on the App Store">
-        <img src="/app-store-badge.svg" alt="Download on the App Store">
-      </a>
+<header class="top">
+  <div class="top-row">
+    <a class="top-left" href="/" aria-label="Gomu — home"><img src="/img/gomu-mark.webp" alt="" width="30" height="30"><span class="brand-name">Gomu</span></a>
+    <nav class="pillnav" aria-label="Main">
+      <a href="#top" class="active">Home</a>
+      <a href="#how">How it works</a>
+      <a href="#get">Get the app</a>
+      <a href="/support">Support</a>
+    </nav>
+    <div class="top-right">
+      <span class="status"><i class="dot"></i>Online<br><b>iOS · Android</b></span>
+      <span class="vrule" aria-hidden="true"></span>
+      <a class="wave" href="/#get" aria-label="Get the app" title="Get the app"><i></i><i></i><i></i><i></i><i></i><i></i><i></i></a>
+      <a class="btn-get" href="/#get">Get app</a>
       <button class="hamburger" aria-label="Menu" aria-expanded="false">
-        <svg class="icon-menu" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+        <svg class="icon-menu" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 8h16M4 16h16"/></svg>
         <svg class="icon-close" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M6 6l12 12M18 6L6 18"/></svg>
       </button>
     </div>
   </div>
-  <div class="scrub-track">
-    <div class="scrub-marks">
-      <a class="scrub-mark" href="#top"><span class="t">00:00</span><span class="lbl">Gomu</span></a>
-      <a class="scrub-mark" href="#tap"><span class="t">00:08</span><span class="lbl">Tap any word</span></a>
-      <a class="scrub-mark" href="#review"><span class="t">00:15</span><span class="lbl">Spaced review</span></a>
-      <a class="scrub-mark" href="#level"><span class="t">00:21</span><span class="lbl">Matched to you</span></a>
-      <a class="scrub-mark" href="#streak"><span class="t">00:27</span><span class="lbl">Streaks</span></a>
-      <a class="scrub-mark" href="#unlock"><span class="t">00:33</span><span class="lbl">Achievements</span></a>
-      <a class="scrub-mark" href="#specs"><span class="t">00:40</span><span class="lbl">Why Gomu</span></a>
-      <a class="scrub-mark" href="/privacy.html"><span class="lbl">Privacy Policy</span></a>
-    </div>
-  </div>
   <nav class="mobile-menu" aria-label="Mobile">
-    <a href="#top"><span class="t">00:00</span><span>Gomu</span></a>
-    <a href="#tap"><span class="t">00:08</span><span>Tap any word</span></a>
-    <a href="#review"><span class="t">00:15</span><span>Spaced review</span></a>
-    <a href="#level"><span class="t">00:21</span><span>Matched to you</span></a>
-    <a href="#streak"><span class="t">00:27</span><span>Streaks</span></a>
-    <a href="#unlock"><span class="t">00:33</span><span>Achievements</span></a>
-    <a href="#specs"><span class="t">00:40</span><span>Why Gomu</span></a>
-    <a href="/privacy.html"><span>Privacy Policy</span></a>
-    <a href="/support.html"><span>Support</span></a>
+    <a href="#top">Home <span>00</span></a>
+    <a href="#how">How it works <span>01</span></a>
+    <a href="#get">Get the app <span>02</span></a>
+    <a href="/support">Support <span>→</span></a>
+    <a href="/privacy">Privacy <span>→</span></a>
   </nav>
 </header>
 
 <main id="top">
-  <section class="hero" style="border-top:none;">
+
+  <!-- ============ HERO ============ -->
+  <section class="hero">
     <div class="wrap">
       <div class="hero-copy">
-        <div class="gloss"><span class="reading">がくしゅう</span></div>
-        <h1 class="hero-title">Learn Japanese<br>by <span class="hl">watching</span>.</h1>
-        <p class="hero-lede">Gomu turns real Japanese video — dramas, interviews, news, and creators — into a language lesson you actually want to scroll through. Tap any word, save it, review it with spaced repetition.</p>
-        <div class="hero-ctas">
-          <a class="badge-btn" href="https://play.google.com/store/apps/details?id=com.theapplicationcompany.gomu" aria-label="Get it on Google Play">
-            <img src="/google-play-badge.png" alt="Get it on Google Play">
-          </a>
-          <a class="badge-btn appstore" href="https://apps.apple.com/app/id6814856077" aria-label="Download on the App Store">
-            <img src="/app-store-badge.svg" alt="Download on the App Store">
-          </a>
-          <a class="btn ghost" href="#tap">Watch how it works ↓</a>
-        </div>
-        <div class="hero-spec">
-          <span><b>N5–N1</b> JLPT range</span>
-          <span><b>iPhone, iPad</b> &amp; Android</span>
-          <span><b>0</b> ads or trackers</span>
-        </div>
-      </div>
-      <div class="hero-frame">
-        <div class="vframe">
-          <div class="vframe-chrome">
-            <span class="rec">REC 0:07 / 0:30</span>
-            <span>N4 · やさしい日本語</span>
-          </div>
-          <div class="vframe-media">
-            <img src="/screenshots/01_hero.png" alt="Gomu feed showing a real Japanese video clip with tappable subtitles">
-          </div>
-          <div class="vframe-caption">
-            <div class="jp">また <span class="word">どこかで</span> 会いましょう</div>
-            <div class="en">"dokoka de" — somewhere, sometime — tap for reading &amp; meaning</div>
-          </div>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <section id="tap-section">
-    <div class="wrap">
-      <div class="section-head">
-        <div class="gloss"><span class="reading">つかいかた</span></div>
-        <h2 class="section-title">Every scroll teaches you something real.</h2>
-      </div>
-
-      <div class="transcript">
-        <div class="entry" id="tap">
-          <div class="tc"><b>00:08</b>0:08 / 0:30</div>
-          <div class="entry-pair">
-            <div class="entry-copy">
-              <h3 class="entry-title">Tap any word. Instantly.</h3>
-              <p class="entry-body">Subtitles under every clip are fully tappable — get the reading, romaji, and meaning of any word the second you hear it, without leaving the video.</p>
-            </div>
-            <div class="vframe">
-              <div class="vframe-media"><img src="/screenshots/02_tap_any_word.png" alt="Tapping a word in the subtitles to see its meaning and reading"></div>
-            </div>
-          </div>
-        </div>
-
-        <div class="entry" id="review">
-          <div class="tc"><b>00:15</b>0:15 / 0:30</div>
-          <div class="entry-pair">
-            <div class="entry-copy">
-              <h3 class="entry-title">Spaced review, done right.</h3>
-              <p class="entry-body">Words you save get scheduled automatically — the ones you're about to forget come back sooner, the ones you know well come back less. No manual deck-building.</p>
-            </div>
-            <div class="vframe">
-              <div class="vframe-media"><img src="/screenshots/03_spaced_review.png" alt="Spaced-repetition flashcard review screen"></div>
-            </div>
-          </div>
-        </div>
-
-        <div class="entry" id="level">
-          <div class="tc"><b>00:21</b>0:21 / 0:30</div>
-          <div class="entry-pair">
-            <div class="entry-copy">
-              <h3 class="entry-title">Every clip, matched to you.</h3>
-              <p class="entry-body">Pick your JLPT level — N5 through N1 — and the feed personalizes itself. Beginners never get thrown into native-speed news; advanced learners never get baby talk.</p>
-            </div>
-            <div class="vframe">
-              <div class="vframe-media"><img src="/screenshots/04_matched_level.png" alt="Feed personalized to a chosen JLPT level"></div>
-            </div>
-          </div>
-        </div>
-
-        <div class="entry" id="streak">
-          <div class="tc"><b>00:27</b>0:27 / 0:30</div>
-          <div class="entry-pair">
-            <div class="entry-copy">
-              <h3 class="entry-title">Streaks that actually stick.</h3>
-              <p class="entry-body">A daily streak, a heatmap of your activity, and unlockable achievements — the same habit loops that make short video addictive, pointed at something worth remembering.</p>
-            </div>
-            <div class="vframe">
-              <div class="vframe-media"><img src="/screenshots/05_streaks.png" alt="Daily streak and activity heatmap"></div>
-            </div>
-          </div>
-        </div>
-
-        <div class="entry" id="unlock">
-          <div class="tc"><b>00:33</b>0:33 / 0:30</div>
-          <div class="entry-pair">
-            <div class="entry-copy">
-              <h3 class="entry-title">Unlock as you learn.</h3>
-              <p class="entry-body">Badges and milestones for the things that actually mark progress — words saved, clips watched, streaks kept — so growth feels like something, not just a number.</p>
-            </div>
-            <div class="vframe">
-              <div class="vframe-media"><img src="/screenshots/06_achievements.png" alt="Achievement badges unlocked in the app"></div>
-            </div>
-          </div>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <section id="specs">
-    <div class="wrap">
-      <div class="section-head">
-        <div class="gloss"><span class="reading">なぜ ごむ</span></div>
-        <h2 class="section-title">Textbook Japanese and real spoken Japanese are different languages.</h2>
-      </div>
-      <div class="ticker">
-        <div class="tick"><div class="n">N5<span class="u">→</span>N1</div><div class="l">Full JLPT range, personalized</div></div>
-        <div class="tick"><div class="n">30<span class="u">s</span></div><div class="l">Max per clip — built for a real habit</div></div>
-        <div class="tick"><div class="n">0<span class="u">×</span></div><div class="l">Ads in the app</div></div>
-        <div class="tick"><div class="n">1<span class="u">tap</span></div><div class="l">To delete your account, anytime</div></div>
-      </div>
-      <div class="pillbar">
-        <span class="pill">Real creator clips, credited</span>
-        <span class="pill">No ad targeting</span>
-        <span class="pill">No data sold</span>
-        <span class="pill">No ads in the app</span>
-        <span class="pill">In-app account deletion</span>
-      </div>
-    </div>
-  </section>
-
-  <section class="outro">
-    <div class="wrap">
-      <div class="gloss"><span class="reading">はじめよう</span></div>
-      <h2 class="outro-title">Start learning from real Japanese today.</h2>
-      <p>Free to download on the App Store and Google Play. Play. Watch. Speak Japanese.</p>
-      <div class="hero-ctas">
-        <a class="badge-btn" href="https://play.google.com/store/apps/details?id=com.theapplicationcompany.gomu" aria-label="Get it on Google Play">
-          <img src="/google-play-badge.png" alt="Get it on Google Play">
+        <div class="eyebrow mono">Anime <span>/</span> movies <span>/</span> dramas</div>
+        <h1 class="hero-title">learn <button class="flip" type="button" aria-pressed="false" aria-label="日本語, Japanese — tap to flip"><span class="flip-in"><span class="face front" lang="ja"><ruby>日本語<rt>にほんご</rt></ruby></span><span class="face back">japanese</span></span></button><br>by scrolling<i class="dot"></i></h1>
+        <p class="hero-sub">The science-backed app for becoming fluent in Japanese.</p>
+        <a class="hero-cta mono" href="#how"><span class="line"></span>See how it works
+          <span class="arr"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M12 5v14M6 13l6 6 6-6"/></svg></span>
         </a>
-        <a class="badge-btn appstore" href="https://apps.apple.com/app/id6814856077" aria-label="Download on the App Store">
-          <img src="/app-store-badge.svg" alt="Download on the App Store">
-        </a>
+        <div class="badges">
+          <a href="https://apps.apple.com/app/id6814856077" aria-label="Download on the App Store"><img src="/app-store-badge.svg" alt="Download on the App Store" height="40"></a>
+          <a href="https://play.google.com/store/apps/details?id=com.theapplicationcompany.gomu" aria-label="Get it on Google Play"><img src="/google-play-badge.png" alt="Get it on Google Play" height="40"></a>
+        </div>
+      </div>
+
+      <div class="hero-stage">
+        <!-- the app on a loop: scroll clips → tap a word → meaning → save -->
+        <div class="phone big iphone hero-phone">
+          <span class="pbtn l1" aria-hidden="true"></span><span class="pbtn l2" aria-hidden="true"></span><span class="pbtn l3" aria-hidden="true"></span><span class="pbtn r1" aria-hidden="true"></span>
+          <div class="screen vscreen">
+            <video autoplay muted loop playsinline preload="auto" poster="/video/hero-demo.webp?v=20261124120323" aria-label="Recording of the Gomu app: scrolling three clips, tapping a word to see its meaning, and saving it">
+              <source src="/video/hero-demo.mp4?v=20261124120323" type="video/mp4">
+            </video>
+          </div>
+        </div>
+        <div class="gomu hgomu" data-mood="idle" data-say="hero">
+          <span class="g-shadow"></span>
+          <div class="g-drag"><div class="g-float"><div class="g-hop"><div class="g-squish">
+            <img class="g-img" src="/img/gomu-hero.webp" alt="Gomu, a round purple mochi wearing a white headband with a red dot" width="1100" height="921">
+          </div></div></div></div>
+        </div>
+      </div>
+    </div>
+    <div class="hero-corner l">Real anime<br>Real dramas<br>Real Japanese</div>
+    <div class="hero-corner r">Scroll<span class="rail"></span><span class="knob"></span></div>
+  </section>
+
+  <div class="marquee" aria-hidden="true">
+    <div class="marquee-track">
+      <span><b>アニメ</b> Anime</span><span><b>映画</b> Movies</span><span><b>ドラマ</b> Dramas</span><span><b>ラジオ</b> Podcasts</span><span><b>単語</b> Tap any word</span><span><b>復習</b> Smart review</span><span><b>N5 → N1</b> Your level</span>
+      <span><b>アニメ</b> Anime</span><span><b>映画</b> Movies</span><span><b>ドラマ</b> Dramas</span><span><b>ラジオ</b> Podcasts</span><span><b>単語</b> Tap any word</span><span><b>復習</b> Smart review</span><span><b>N5 → N1</b> Your level</span>
+    </div>
+  </div>
+
+  <!-- ============ REVIEWS (real 5-star Google Play reviews, verbatim) ============ -->
+  <section class="reviews" id="reviews" aria-labelledby="reviews-title">
+    <div class="wrap">
+      <div class="sec-head center rv">
+        <span class="kicker">Loved by 10,000+ learners</span>
+        <h2 class="sec-title" id="reviews-title">Learners <em>love</em> it.</h2>
+        <p>Real reviews from people learning Japanese with Gomu.</p>
+      </div>
+    </div>
+    <div class="rev-row r1"><div class="rev-track"><figure class="rev"><div class="rev-stars" aria-label="5 out of 5 stars">★★★★★</div><blockquote>Gomu is honestly one of the best apps I&#x27;ve found for learning Japanese. It&#x27;s not free, but compared to the cost of language classes or private tutors, I think it&#x27;s absolutely worth it. I love how I can learn new vocabulary and improve my listening skills just by watching reels and reading the transcripts. It makes learning Japanese feel so natural and enjoyable, rather than like studying from a textbook.</blockquote><figcaption><span class="rev-av" aria-hidden="true">M</span><span><b>Mammoo S.</b><small>Google Play · 6 Nov 2026</small></span></figcaption></figure><figure class="rev"><div class="rev-stars" aria-label="5 out of 5 stars">★★★★★</div><blockquote>wonderful app for immersion :) as a N3 level learner I found it helpful, it&#x27;s like reels/shorts, you can set which level of videos you want, it has subs, click on them to see meanings, level, add them to flashcards and review later.</blockquote><figcaption><span class="rev-av" aria-hidden="true">H</span><span><b>Harsh</b><small>Google Play · 28 Oct 2026</small></span></figcaption></figure><figure class="rev"><div class="rev-stars" aria-label="5 out of 5 stars">★★★★★</div><blockquote>Honestly, I didn&#x27;t think scrolling reels could teach me anything. I downloaded Gomu just to try it, and two months later I passed my JLPT [N4]. The transcripts make every video a mini lesson.</blockquote><figcaption><span class="rev-av" aria-hidden="true">N</span><span><b>Narendra S.</b><small>Google Play · 4 Nov 2026</small></span></figcaption></figure><figure class="rev"><div class="rev-stars" aria-label="5 out of 5 stars">★★★★★</div><blockquote>I don&#x27;t have time to sit with textbooks for hours, so Gomu was perfect for me. I used it during breaks, on the bus, and before bed. Those small sessions added up fast.</blockquote><figcaption><span class="rev-av" aria-hidden="true">R</span><span><b>Rohit K.</b><small>Google Play · 4 Nov 2026</small></span></figcaption></figure><figure class="rev"><div class="rev-stars" aria-label="5 out of 5 stars">★★★★★</div><blockquote>Best way to learn Japanese. Scrolling reels keeps me coming back every day. It&#x27;s best for beginners.</blockquote><figcaption><span class="rev-av" aria-hidden="true">K</span><span><b>Kapil Y.</b><small>Google Play · 19 Oct 2026</small></span></figcaption></figure><figure class="rev"><div class="rev-stars" aria-label="5 out of 5 stars">★★★★★</div><blockquote>Best app to learn japanese by just watching reels. This is one of the most unique app to learn language.</blockquote><figcaption><span class="rev-av" aria-hidden="true">S</span><span><b>Sneha Y.</b><small>Google Play · 9 Oct 2026</small></span></figcaption></figure><figure class="rev"><div class="rev-stars" aria-label="5 out of 5 stars">★★★★★</div><blockquote>The most unique app to learn japanese. I really like the concept of doom scrolling. Worth every penny.</blockquote><figcaption><span class="rev-av" aria-hidden="true">S</span><span><b>Soni Y.</b><small>Google Play · 9 Nov 2026</small></span></figcaption></figure><div class="rev-dup" aria-hidden="true"><figure class="rev"><div class="rev-stars" aria-label="5 out of 5 stars">★★★★★</div><blockquote>Gomu is honestly one of the best apps I&#x27;ve found for learning Japanese. It&#x27;s not free, but compared to the cost of language classes or private tutors, I think it&#x27;s absolutely worth it. I love how I can learn new vocabulary and improve my listening skills just by watching reels and reading the transcripts. It makes learning Japanese feel so natural and enjoyable, rather than like studying from a textbook.</blockquote><figcaption><span class="rev-av" aria-hidden="true">M</span><span><b>Mammoo S.</b><small>Google Play · 6 Nov 2026</small></span></figcaption></figure><figure class="rev"><div class="rev-stars" aria-label="5 out of 5 stars">★★★★★</div><blockquote>wonderful app for immersion :) as a N3 level learner I found it helpful, it&#x27;s like reels/shorts, you can set which level of videos you want, it has subs, click on them to see meanings, level, add them to flashcards and review later.</blockquote><figcaption><span class="rev-av" aria-hidden="true">H</span><span><b>Harsh</b><small>Google Play · 28 Oct 2026</small></span></figcaption></figure><figure class="rev"><div class="rev-stars" aria-label="5 out of 5 stars">★★★★★</div><blockquote>Honestly, I didn&#x27;t think scrolling reels could teach me anything. I downloaded Gomu just to try it, and two months later I passed my JLPT [N4]. The transcripts make every video a mini lesson.</blockquote><figcaption><span class="rev-av" aria-hidden="true">N</span><span><b>Narendra S.</b><small>Google Play · 4 Nov 2026</small></span></figcaption></figure><figure class="rev"><div class="rev-stars" aria-label="5 out of 5 stars">★★★★★</div><blockquote>I don&#x27;t have time to sit with textbooks for hours, so Gomu was perfect for me. I used it during breaks, on the bus, and before bed. Those small sessions added up fast.</blockquote><figcaption><span class="rev-av" aria-hidden="true">R</span><span><b>Rohit K.</b><small>Google Play · 4 Nov 2026</small></span></figcaption></figure><figure class="rev"><div class="rev-stars" aria-label="5 out of 5 stars">★★★★★</div><blockquote>Best way to learn Japanese. Scrolling reels keeps me coming back every day. It&#x27;s best for beginners.</blockquote><figcaption><span class="rev-av" aria-hidden="true">K</span><span><b>Kapil Y.</b><small>Google Play · 19 Oct 2026</small></span></figcaption></figure><figure class="rev"><div class="rev-stars" aria-label="5 out of 5 stars">★★★★★</div><blockquote>Best app to learn japanese by just watching reels. This is one of the most unique app to learn language.</blockquote><figcaption><span class="rev-av" aria-hidden="true">S</span><span><b>Sneha Y.</b><small>Google Play · 9 Oct 2026</small></span></figcaption></figure><figure class="rev"><div class="rev-stars" aria-label="5 out of 5 stars">★★★★★</div><blockquote>The most unique app to learn japanese. I really like the concept of doom scrolling. Worth every penny.</blockquote><figcaption><span class="rev-av" aria-hidden="true">S</span><span><b>Soni Y.</b><small>Google Play · 9 Nov 2026</small></span></figcaption></figure></div></div></div>
+    <div class="rev-row r2"><div class="rev-track"><figure class="rev"><div class="rev-stars" aria-label="5 out of 5 stars">★★★★★</div><blockquote>I used to waste hours on Instagram every night. Now I scroll Gomu instead, and it feels exactly the same, except I&#x27;m learning Japanese. It replaced a bad habit with a good one.</blockquote><figcaption><span class="rev-av" aria-hidden="true">R</span><span><b>Ritesh G.</b><small>Google Play · 4 Nov 2026</small></span></figcaption></figure><figure class="rev"><div class="rev-stars" aria-label="5 out of 5 stars">★★★★★</div><blockquote>Paid, but priceless. Gomu makes learning Japanese as easy and addictive as scrolling Instagram.</blockquote><figcaption><span class="rev-av" aria-hidden="true">G</span><span><b>Gauri S.</b><small>Google Play · 5 Nov 2026</small></span></figcaption></figure><figure class="rev"><div class="rev-stars" aria-label="5 out of 5 stars">★★★★★</div><blockquote>Worth every penny! Gomu feels like TikTok, but every reel teaches me real Japanese</blockquote><figcaption><span class="rev-av" aria-hidden="true">Y</span><span><b>Yunus K.</b><small>Google Play · 5 Nov 2026</small></span></figcaption></figure><figure class="rev"><div class="rev-stars" aria-label="5 out of 5 stars">★★★★★</div><blockquote>Gomu Learn Japanese is a fun and easy way to learn Japanese! The lessons are simple, engaging, and make learning feel enjoyable. Highly recommended for anyone starting their Japanese journey! 🇯🇵✨</blockquote><figcaption><span class="rev-av" aria-hidden="true">D</span><span><b>Deeraj S.</b><small>Google Play · 28 Oct 2026</small></span></figcaption></figure><figure class="rev"><div class="rev-stars" aria-label="5 out of 5 stars">★★★★★</div><blockquote>Gomu isn&#x27;t free, but it&#x27;s worth every penny. My doom scrolling finally teaches me Japanese!</blockquote><figcaption><span class="rev-av" aria-hidden="true">C</span><span><b>Chauhan D.</b><small>Google Play · 5 Nov 2026</small></span></figcaption></figure><figure class="rev"><div class="rev-stars" aria-label="5 out of 5 stars">★★★★★</div><blockquote>I happily pay for Gomu. Scrolling clips is now my favorite way to learn Japanese.</blockquote><figcaption><span class="rev-av" aria-hidden="true">A</span><span><b>Aman R.</b><small>Google Play · 6 Nov 2026</small></span></figcaption></figure><div class="rev-dup" aria-hidden="true"><figure class="rev"><div class="rev-stars" aria-label="5 out of 5 stars">★★★★★</div><blockquote>I used to waste hours on Instagram every night. Now I scroll Gomu instead, and it feels exactly the same, except I&#x27;m learning Japanese. It replaced a bad habit with a good one.</blockquote><figcaption><span class="rev-av" aria-hidden="true">R</span><span><b>Ritesh G.</b><small>Google Play · 4 Nov 2026</small></span></figcaption></figure><figure class="rev"><div class="rev-stars" aria-label="5 out of 5 stars">★★★★★</div><blockquote>Paid, but priceless. Gomu makes learning Japanese as easy and addictive as scrolling Instagram.</blockquote><figcaption><span class="rev-av" aria-hidden="true">G</span><span><b>Gauri S.</b><small>Google Play · 5 Nov 2026</small></span></figcaption></figure><figure class="rev"><div class="rev-stars" aria-label="5 out of 5 stars">★★★★★</div><blockquote>Worth every penny! Gomu feels like TikTok, but every reel teaches me real Japanese</blockquote><figcaption><span class="rev-av" aria-hidden="true">Y</span><span><b>Yunus K.</b><small>Google Play · 5 Nov 2026</small></span></figcaption></figure><figure class="rev"><div class="rev-stars" aria-label="5 out of 5 stars">★★★★★</div><blockquote>Gomu Learn Japanese is a fun and easy way to learn Japanese! The lessons are simple, engaging, and make learning feel enjoyable. Highly recommended for anyone starting their Japanese journey! 🇯🇵✨</blockquote><figcaption><span class="rev-av" aria-hidden="true">D</span><span><b>Deeraj S.</b><small>Google Play · 28 Oct 2026</small></span></figcaption></figure><figure class="rev"><div class="rev-stars" aria-label="5 out of 5 stars">★★★★★</div><blockquote>Gomu isn&#x27;t free, but it&#x27;s worth every penny. My doom scrolling finally teaches me Japanese!</blockquote><figcaption><span class="rev-av" aria-hidden="true">C</span><span><b>Chauhan D.</b><small>Google Play · 5 Nov 2026</small></span></figcaption></figure><figure class="rev"><div class="rev-stars" aria-label="5 out of 5 stars">★★★★★</div><blockquote>I happily pay for Gomu. Scrolling clips is now my favorite way to learn Japanese.</blockquote><figcaption><span class="rev-av" aria-hidden="true">A</span><span><b>Aman R.</b><small>Google Play · 6 Nov 2026</small></span></figcaption></figure></div></div></div>
+  </section>
+
+  <!-- ============ HOW IT WORKS: the app's feed, driven by scroll ============
+       Scenes: clip 1 → clip 2 → clip 3 + tap 助けて → Save → word list → quiz.
+       Clips are the app's own N3 clips, played from the official YouTube uploads. -->
+  <section id="how" class="how">
+    <div class="wrap">
+      <div class="sec-head center rv">
+        <span class="kicker">How Gomu works</span>
+        <h2 class="sec-title">Scroll. Tap. <em>Remember.</em></h2>
+        <p>The fastest way to learn Japanese is to hear lots of it. Gomu makes that easy.</p>
+      </div>
+    </div>
+    <div class="story" style="--scenes:6">
+      <div class="story-pin">
+        <div class="wrap story-grid">
+          <div class="scol">
+            <span class="srail" aria-hidden="true"><i></i></span>
+            <ol class="ssteps">
+            <li class="sstep on" data-step="0">
+              <button class="sdot" type="button" aria-label="Go to step 1">1</button>
+              <div class="sbody"><span class="mono slabel">01 · Scroll</span><h3>Scroll videos you enjoy.</h3><p>Trending movie and anime clips, picked for your level. Swipe up for the next one.</p></div>
+            </li>
+            <li class="sstep" data-step="1">
+              <button class="sdot" type="button" aria-label="Go to step 2">2</button>
+              <div class="sbody"><span class="mono slabel">02 · Tap</span><h3>Tap any word you don't know.</h3><p>Reading, meaning and JLPT level instantly — right on top of the clip.</p></div>
+            </li>
+            <li class="sstep" data-step="2">
+              <button class="sdot" type="button" aria-label="Go to step 3">3</button>
+              <div class="sbody"><span class="mono slabel">03 · Save</span><h3>Save it in one tap.</h3><p>Every word you save goes to your list, with the line you heard it in.</p></div>
+            </li>
+            <li class="sstep" data-step="3">
+              <button class="sdot" type="button" aria-label="Go to step 4">4</button>
+              <div class="sbody"><span class="mono slabel">04 · Quiz</span><h3>Remember it for good.</h3><p>Saved words come back in a quick quiz right before you'd forget them.</p></div>
+            </li>
+            </ol>
+            <div class="scount mono" aria-hidden="true"><b>01</b> / 04</div>
+          </div>
+          <div class="sstage">
+            <div class="phone big iphone">
+              <span class="pbtn l1" aria-hidden="true"></span><span class="pbtn l2" aria-hidden="true"></span><span class="pbtn l3" aria-hidden="true"></span><span class="pbtn r1" aria-hidden="true"></span>
+              <div class="screen app" data-scene="0" aria-label="Demo of the Gomu app feed">
+                <div class="sb"><span>9:41</span><span class="isl"></span><span class="ic"><s></s><i></i></span></div>
+                <div class="feed"><div class="feed-track"></div></div>
+
+                <!-- word card (opens on the tapped word) -->
+                <div class="wsheet" aria-hidden="true">
+                  <div class="wcard2">
+                    <div class="hd"><div><div class="w">助ける<small>たすける</small></div><div class="ro">tasukeru</div></div><span class="num">1</span></div>
+                    <div class="tags"><span class="tag">Ichidan verb</span><span class="tag v">N3</span><span class="spk">🔊</span></div>
+                    <div class="tabs">
+                      <svg class="on" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 4h12a4 4 0 014 4v12H8a4 4 0 01-4-4z"/></svg>
+                      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 5h16v11H9l-5 4z"/></svg>
+                      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 7h16M4 12h16M4 17h10"/></svg>
+                      <span class="bm" aria-label="Save"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><path d="M6 3h12v18l-6-4-6 4z"/></svg></span>
+                    </div>
+                    <ol>
+                      <li><em>1</em><div><span class="pos">Ichidan verb</span><br>to save; to rescue; to spare</div></li>
+                      <li><em>2</em><div><span class="pos">Ichidan verb</span><br>to help; to assist</div></li>
+                    </ol>
+                    <div class="wnote">助けて <b>tasukete</b> — te-form of 助ける “to help / save”</div>
+                  </div>
+                  <div class="toast">✓ Saved to your words</div>
+                </div>
+
+                <!-- your words (after saving) -->
+                <div class="pane words">
+                  <div class="home-hd"><div><div class="big"><span data-count>128</span></div><div class="a-cap" style="color:#fff;margin-top:4px">Japanese words you know 🇯🇵</div></div></div>
+                  <div class="wl">
+                    <div class="date">Today</div>
+                    <div class="wli new"><span class="c">1</span><div class="t"><b>助ける</b><small>たすける</small><p>to save; to rescue; to help</p></div><span class="when">New</span></div>
+                    <div class="wli"><span class="c">2</span><div class="t"><b>守る</b><small>まもる</small><p>to protect; to guard</p></div><span class="when">Back in 2d</span></div>
+                    <div class="wli"><span class="c">3</span><div class="t"><b>直接</b><small>ちょくせつ</small><p>direct; in person</p></div><span class="when">Back in 4d</span></div>
+                    <div class="wli"><span class="c due">4</span><div class="t"><b>大事</b><small>だいじ</small><p>important; precious</p></div><span class="when due">Review now</span></div>
+                    <div class="wli"><span class="c">5</span><div class="t"><b>可愛い</b><small>かわいい</small><p>cute; adorable</p></div><span class="when">Back in 1d</span></div>
+                  </div>
+                  <span class="a-btn rv-btn">1 word to review</span>
+                </div>
+
+                <!-- quiz -->
+                <div class="pane quiz">
+                  <div class="rv-top"><span class="x">✕</span><span class="bar"><i></i></span><span class="a-cap">1 / 1</span></div>
+                  <div class="rv-q"><div class="mono">Meaning</div><div class="w">助ける</div><div class="k">たすける · tasukeru</div><div class="a-cap">What does this mean?</div></div>
+                  <div class="opts">
+                    <div class="opt">to protect; to guard</div>
+                    <div class="opt" data-right>to save; to rescue; to help</div>
+                    <div class="opt">direct; in person</div>
+                    <div class="opt">important; precious</div>
+                  </div>
+                  <div class="verdict">Correct!</div>
+                  <div class="ctx"><div class="a-cap">Heard in “Zootopia 2 — Why Help Us?”</div><div class="j">なんで<b>助けて</b>くれるの？</div><div class="a-cap" style="color:#cfd6e4">Why are you helping us?</div></div>
+                </div>
+
+                <span class="tapfx" aria-hidden="true"></span>
+                <span class="home-ind"></span>
+              </div>
+            </div>
+            <div class="gomu sgomu" data-mood="idle"><span class="g-shadow"></span><div class="g-drag"><div class="g-float"><div class="g-hop"><div class="g-squish"><img class="g-img" src="/img/gomu.webp" alt="" loading="lazy" width="600" height="502"></div></div></div></div></div>
+            <div class="shint mono" aria-hidden="true">Scroll <span>↓</span></div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <script type="application/json" id="clipdata">[{"yt":"VUs3oZKy3rs","a":26.92,"b":46.6,"title":"The Grinch — Just Ask Santa Yourself","ch":"IlluminationJP","lv":"N3","segs":[{"s":26.92,"e":28.38,"en":"They're not demands.","t":[["要求","ようきゅう","youkyuu"],["なんか","","nanka"],["じゃ","","ja"],["ない","","nai"],["。","",""]]},{"s":28.8,"e":29.68,"en":"It's a wish.","t":[["お","","o"],["願い事","ねがいごと","negaigoto"],["よ","","yo"],["。","",""]]},{"s":30.28,"e":33.6,"en":"My wish is really, really important.","t":[["私","わたし","watashi"],["の","","no"],["お","","o"],["願い事","ねがいごと","negaigoto"],["は","","ha"],["、","",""],["とっても","","tottemo"],["とっても","","tottemo"],["大事","だいじ","daiji"],["な","","na"],["の","","no"],["。","",""]]},{"s":33.6,"e":35.26,"en":"Then instead of writing some letter,","t":[["じゃあ","","jaa"],["、","",""],["手紙","てがみ","tegami"],["なんか","","nanka"],["じゃ","","ja"],["なく","","naku"],["て","","te"]]},{"s":35.26,"e":37.76,"en":"why not just meet Santa and tell him yourself?","t":[["サンタ","","santa"],["に","","ni"],["会っ","あっ","a"],["て","","te"],["、","",""],["直接","ちょくせつ","chokusetsu"],["言え","いえ","ie"],["ば","","ba"],["いい","","ii"],["ん","","n"],["じゃ","","ja"],["ない","","nai"],["の","","no"],["か","","ka"],["。","",""]]},{"s":38.36,"e":39.6,"en":"Oh, right, right.","t":[["あー","","aa"],["、","",""],["そっか","","sokka"],["そっか","","sokka"],["。","",""]]},{"s":39.6,"e":41.72,"en":"Nobody's ever seen him.","t":[["誰","だれ","dare"],["も","","mo"],["見","み","mi"],["た","","ta"],["こと","","koto"],["ない","","nai"],["ん","","n"],["だ","","da"],["。","",""]]},{"s":42.24,"e":42.96,"en":"Hmm.","t":[["うーん","","uun"],["。","",""]]},{"s":42.96,"e":44.3,"en":"How silly of me.","t":[["俺","おれ","ore"],["と","","to"],["し","","shi"],["た","","ta"],["こと","","koto"],["が","","ga"],["。","",""]]},{"s":44.3,"e":45.2,"en":"Come on, Max.","t":[["行く","いく","iku"],["ぞ","","zo"],["、","",""],["マックス","","makkusu"],["。","",""]]},{"s":45.2,"e":46.26,"en":"I've got no business with kids.","t":[["ガキ","","gaki"],["に","","ni"],["用","よう","you"],["は","","ha"],["ない","","nai"],["。","",""]]}]},{"yt":"h2026b392TE","a":1.9,"b":17.3,"title":"Despicable Me 4 — Finally, Daddy Time","ch":"IlluminationJP","lv":"N3","segs":[{"s":2.22,"e":5.84,"en":"Right then, even the great Daddy's getting tired now.","t":[["さて","","sate"],["と","","to"],["、","",""],["さすが","","sasuga"],["の","","no"],["ダディ","","dadi"],["も","","mo"],["そろそろ","","sorosoro"],["お","","o"],["疲れ","つかれ","tsukare"],["モード","","moodo"],["や","","ya"],["。","",""]]},{"s":5.84,"e":9.42,"en":"Diaper's changed, you've got your pacifier, your sippy cup,","t":[["おむつ","","omutsu"],["も","","mo"],["替え","かえ","kae"],["た","","ta"],["し","","shi"],["、","",""],["おしゃぶり","","oshaburi"],["も","","mo"],["ある","","aru"],["し","","shi"],["、","",""],["マグ","","magu"],["も","","mo"],["ある","","aru"],["し","","shi"],["、","",""]]},{"s":9.42,"e":11.6,"en":"and your balloon too. Perfect!","t":[["それ","","sore"],["に","","ni"],["風船","ふうせん","fuusen"],["も","","mo"],["ある","","aru"],["し","","shi"],["、","",""],["完璧","かんぺき","kanpeki"],["！","",""]]},{"s":11.82,"e":14.28,"en":"Right? You love balloons, don't you?","t":[["せ","","se"],["やろ","","yaro"],["？","",""],["風船","ふうせん","fuusen"],["好き","すき","suki"],["や","","ya"],["もん","","mon"],["なあ","","naa"],["。","",""]]},{"s":14.28,"e":16.94,"en":"Alright! Finally, it's my time.","t":[["よっしゃ","","yossha"],["！","",""],["ようやく","","youyaku"],["俺","おれ","ore"],["の","","no"],["時間","じかん","jikan"],["や","","ya"],["。","",""]]}]},{"yt":"hEUeFm1q3I4","a":19.5,"b":37.0,"title":"Zootopia 2 — Why Help Us?","ch":"ディズニー公式","lv":"N3","segs":[{"s":19.86,"e":21.86,"en":"This way! Follow me!","t":[["こっち","","kotchi"],["だ","","da"],["！","",""],["つい","","tsui"],["て","","te"],["こい","","koi"],["！","",""]]},{"s":24.44,"e":26.42,"en":"Wait! Why are you helping us?","t":[["待っ","まっ","ma"],["て","","te"],["！","",""],["なん","","nan"],["で","","de"],["助け","たすけ","tasuke"],["て","","te"],["くれる","","kureru"],["の","","no"],["？","",""]]},{"s":26.68,"e":28.7,"en":"You protected the city before, right?","t":[["前","まえ","mae"],["に","","ni"],["町","まち","machi"],["を","","o"],["守っ","まもっ","mamo"],["て","","te"],["くれ","","kure"],["たろ","","taro"],["。","",""]]},{"s":28.7,"e":30.78,"en":"You two can do it again.","t":[["あんた","","anta"],["ら","","ra"],["なら","","nara"],["もう一度","もういちど","mouichido"],["やれる","","yareru"],["。","",""]]},{"s":31.18,"e":32.44,"en":"If it works out,","t":[["もし","","moshi"],["うまく","","umaku"],["いけ","","ike"],["ば","","ba"],["、","",""]]},{"s":32.98,"e":36.6,"en":"maybe they'll understand reptiles aren't so different.","t":[["爬虫類","はちゅうるい","hachuurui"],["も","","mo"],["そう","","sou"],["違わ","ちがわ","chigawa"],["ない","","nai"],["と","","to"],["わかっ","","waka"],["て","","te"],["くれる","","kureru"],["か","","ka"],["も","","mo"],["な","","na"],["。","",""]]}]}]</script>
+  </section>
+
+  <!-- ============ WHAT YOU WATCH + NUMBERS ============ -->
+  <section id="watch">
+    <div class="wrap">
+      <div class="sec-head rv">
+        <div>
+          <span class="mono">What you watch / 03</span>
+          <h2 class="sec-title">Japanese the way<br>it's <em>really</em> spoken.</h2>
+        </div>
+        <p>Real voices, real speed, real slang — picked by hand for each level and played from the official channels that made them.</p>
+      </div>
+      <div class="formats">
+        <div class="fmt dark rv"><span class="k">アニメ</span><span class="mono">01</span><div><h3>Anime</h3><p>Everyday talk, jokes and big emotions from the shows you love.</p></div></div>
+        <div class="fmt rv"><span class="k">映画</span><span class="mono">02</span><div><h3>Movies</h3><p>Natural conversations with clear, cinematic delivery.</p></div></div>
+        <div class="fmt rv"><span class="k">ラジオ</span><span class="mono">03</span><div><h3>Podcasts</h3><p>Real people talking — perfect listening practice.</p></div></div>
+        <div class="fmt rv"><span class="k">ドラマ</span><span class="mono">04</span><div><h3>Dramas</h3><p>Polite speech, casual speech, and everything in between.</p></div></div>
+      </div>
+      <div class="ticker rv">
+        <div class="tick"><div class="n">N5<span class="u">→</span>N1</div><div class="l">The full JLPT range, matched to you</div></div>
+      </div>
+      <div class="pillbar rv">
+        <span class="pill">Creators credited</span><span class="pill">No ad targeting</span><span class="pill">iPhone · iPad · Android</span><span class="pill">In-app account deletion</span>
       </div>
     </div>
   </section>
+
+  <!-- ============ WHY IT WORKS ============ -->
+  <section class="why" id="why">
+    <div class="wrap">
+      <div class="sec-head center rv">
+        <span class="kicker">Why it works</span>
+        <h2 class="sec-title">Built on how people <em>actually</em> learn.</h2>
+        <p>No grammar drills. No made-up sentences. Gomu is built on three ideas from language-learning research.</p>
+      </div>
+      <div class="why-grid">
+        <article class="why-card rv">
+          <span class="why-n">01</span>
+          <span class="why-k">Comprehensible input</span>
+          <h3>Understand first.</h3>
+          <p>You pick up a language by understanding real messages, not by memorising rules. Gomu gives you clips at your level, so new words make sense from the scene.</p>
+          <span class="why-src">Krashen, 1982</span>
+        </article>
+        <article class="why-card rv">
+          <span class="why-n">02</span>
+          <span class="why-k">Spaced repetition</span>
+          <h3>Review right before you forget.</h3>
+          <p>Reviewing at growing intervals beats cramming. Gomu schedules every word you save — sooner if it's hard, later once you know it.</p>
+          <span class="why-src">The spacing effect · Ebbinghaus, 1885</span>
+        </article>
+        <article class="why-card rv">
+          <span class="why-n">03</span>
+          <span class="why-k">Learning in context</span>
+          <h3>Words that come with a scene.</h3>
+          <p>A word from a moment you enjoyed sticks better than one from a list. Every review shows the line you first heard it in.</p>
+          <span class="why-src">Context &amp; memory</span>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ FAQ (full-width dark band) ============ -->
+  <section class="faq-sec" id="faq">
+    <div class="wrap">
+      <div class="sec-head center rv">
+        <span class="kicker">FAQ</span>
+        <h2 class="sec-title">Good <em>questions.</em></h2>
+        <p>Everything people usually ask before they download.</p>
+      </div>
+      <div class="faq-cols rv">
+        <div class="faq-col">
+            <details open><summary><span class="q-n">01</span><span class="q-t">What is Gomu?</span></summary><p>Gomu is an app that teaches you Japanese through short clips from anime, movies and dramas. Tap any word in the subtitles to see what it means, save it, and Gomu brings it back in quick reviews so you remember it.</p></details>
+            <details><summary><span class="q-n">02</span><span class="q-t">How is Gomu different from Duolingo?</span></summary><p><b>Less drilling, more real Japanese.</b> Duolingo teaches with practice sentences. Gomu drops you into the way people actually talk in anime, movies and dramas — and helps you keep every word you save.</p></details>
+            <details><summary><span class="q-n">03</span><span class="q-t">Is Gomu beginner-friendly?</span></summary><p>Yes. Pick N5 and you'll get easy clips. Every line has furigana, romaji and an English translation, so you can follow along before you can read Japanese.</p></details>
+            <details><summary><span class="q-n">04</span><span class="q-t">Which devices does Gomu work on?</span></summary><p>iPhone, iPad and Android.</p></details>
+        </div>
+        <div class="faq-col">
+            <details><summary><span class="q-n">05</span><span class="q-t">Is Gomu free?</span></summary><p>Gomu is free to download. Gomu Premium is a subscription — plans, prices and any free trial are shown in the app before you pay, and you can cancel anytime from your App Store or Google Play account.</p></details>
+            <details><summary><span class="q-n">06</span><span class="q-t">Which levels does Gomu cover?</span></summary><p>All five JLPT levels, N5 to N1. Your feed is built around your level, and you can change it anytime.</p></details>
+            <details><summary><span class="q-n">07</span><span class="q-t">Does it help with the JLPT?</span></summary><p>Yes. Clips and words are tagged N5 to N1, and each level has goals and a level quiz, so you can see when you're ready to move up.</p></details>
+            <details><summary><span class="q-n">08</span><span class="q-t">Does Gomu show ads?</span></summary><p>No ads, ever — and we never sell your data.</p></details>
+        </div>
+      </div>
+      <div class="faq-more rv"><a class="faq-btn" href="/support">More answers on our support page <span aria-hidden="true">→</span></a></div>
+    </div>
+  </section>
+
+  <!-- ============ GET THE APP ============ -->
+  <section class="get" id="get">
+    <div class="wrap get-grid">
+      <div class="get-copy rv">
+        <span class="kicker">Free to download</span>
+        <h2 class="sec-title">Start learning in<br><em>under a minute.</em></h2>
+        <p class="get-lede">Download Gomu, pick your level, and your feed of real anime and movie clips is ready. A few minutes a day is all it takes.</p>
+        <div class="badges get-badges">
+          <a href="https://apps.apple.com/app/id6814856077" aria-label="Download on the App Store"><img src="/app-store-badge.svg" alt="Download on the App Store" height="52"></a>
+          <a href="https://play.google.com/store/apps/details?id=com.theapplicationcompany.gomu" aria-label="Get it on Google Play"><img src="/google-play-badge.png" alt="Get it on Google Play" height="52"></a>
+        </div>
+        <p class="get-note">Free on iPhone, iPad &amp; Android</p>
+        <ul class="get-points">
+          <li><b>No ads</b>, ever</li>
+          <li><b>N5 → N1</b>, matched to you</li>
+          <li><b>Official clips</b>, credited</li>
+          <li><b>Delete</b> your account anytime</li>
+        </ul>
+      </div>
+
+      <div class="get-card rv">
+        <div class="get-qr">
+          <img src="/img/get-qr.svg" alt="QR code to download Gomu" width="148" height="148">
+          <div>
+            <b>Scan to download</b>
+            <span>Point your phone's camera here — it opens the right store for your phone.</span>
+          </div>
+        </div>
+        <ol class="get-steps">
+          <li><i>1</i><div><b>Download Gomu</b><span>Free on the App Store and Google Play.</span></div></li>
+          <li><i>2</i><div><b>Pick your level</b><span>N5 to N1 — you can change it anytime.</span></div></li>
+          <li><i>3</i><div><b>Start scrolling</b><span>Tap any word, save it, and remember it.</span></div></li>
+        </ol>
+        <img class="get-gomu" src="/img/gomu-love.webp" alt="" width="526" height="493" loading="lazy">
+      </div>
+    </div>
+  </section>
+
 </main>
 
 <footer class="site">
   <div class="wrap">
     <div>
-      <div class="foot-brand">
-        <img src="/logo.png" alt="Gomu">
-        <span>Gomu</span>
-      </div>
+      <div class="foot-brand"><img src="/img/gomu-mark.webp" alt="" width="28" height="28"><span>gomu</span></div>
       <div class="foot-jp">学べば学ぶほど、話せるようになる。</div>
     </div>
     <div class="foot-links">
-      <div class="foot-col">
-        <span class="h">Product</span>
-        <a href="#tap">How it works</a>
-        <a href="https://apps.apple.com/app/id6814856077">App Store</a>
-        <a href="https://play.google.com/store/apps/details?id=com.theapplicationcompany.gomu">Google Play</a>
-      </div>
-      <div class="foot-col">
-        <span class="h">Legal</span>
-        <a href="/privacy.html">Privacy Policy</a>
-        <a href="/refund">Refund Policy</a>
-        <a href="/delete-account">Delete account</a>
-      </div>
-      <div class="foot-col">
-        <span class="h">Contact</span>
-        <a href="mailto:anvelopers368@gmail.com">anvelopers368@gmail.com</a>
-      </div>
+      <div class="foot-col"><span class="h">Product</span><a href="#how">How it works</a><a href="#get">Get the app</a><a href="https://apps.apple.com/app/id6814856077">App Store</a><a href="https://play.google.com/store/apps/details?id=com.theapplicationcompany.gomu">Google Play</a></div>
+      <div class="foot-col"><span class="h">Legal</span><a href="/privacy">Privacy Policy</a><a href="/refund">Refund Policy</a><a href="/delete-account">Delete account</a></div>
+      <div class="foot-col"><span class="h">Help</span><a href="/support">Support</a><a href="mailto:anvelopers368@gmail.com">anvelopers368@gmail.com</a></div>
     </div>
   </div>
-  <div class="foot-bottom">
-    <span>© 2026 GOMU</span>
-    <div class="foot-support">
-      <span class="label">Support</span>
-      <a href="mailto:anvelopers368@gmail.com">anvelopers368@gmail.com</a>
-    </div>
-  </div>
+  <div class="foot-bottom"><span>© 2026 Gomu</span><span>Made for learners, by learners</span></div>
 </footer>
 
-<script src="/js/site.js"></script>
+
+
+<script src="/js/site.js?v=20261124022300"></script>
 </body>
 </html>

@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Get Gomu</title>
+<meta name="robots" content="noindex">
+<link rel="icon" href="/favicon.png">
+<script>
+  // One link for the QR code: iPhone/iPad → App Store, Android → Google Play,
+  // anything else → the download section of the home page.
+  (function () {
+    var ua = navigator.userAgent || '';
+    var ios = /iPhone|iPad|iPod/i.test(ua) || (/Macintosh/i.test(ua) && navigator.maxTouchPoints > 1);
+    var url = ios ? 'https://apps.apple.com/app/id6814856077'
+      : /Android/i.test(ua) ? 'https://play.google.com/store/apps/details?id=com.theapplicationcompany.gomu'
+      : '/#get';
+    location.replace(url);
+  })();
+</script>
+<style>
+  body{ margin: 0; min-height: 100vh; display: grid; place-items: center; font: 16px/1.5 system-ui, sans-serif; background: #FCFBFF; color: #15131D; }
+  a{ color: #6A54E6; }
+</style>
+</head>
+<body>
+  <p>Opening the app store… <a href="https://apps.apple.com/app/id6814856077">App Store</a> · <a href="https://play.google.com/store/apps/details?id=com.theapplicationcompany.gomu">Google Play</a></p>
+</body>
+</html>
