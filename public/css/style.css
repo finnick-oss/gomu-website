@@ -1023,3 +1023,47 @@ table.glance-table td.tag{ color: var(--text-dim); background: none; font-size: 
 .doc-main h2.platform-title{ font-family: var(--display); font-weight: 800; font-size: clamp(26px,3vw,36px); letter-spacing: -.035em; margin: 0 0 10px; }
 .platform-block .doc-stamp{ margin-bottom: 28px; }
 .platform-jump a.pill{ text-decoration: none; }
+
+/* ================= phone + "desktop site on a phone" fixes ================= */
+/* Mid widths (861–1080px): the status text is hidden, so show the Get-the-app
+   button instead of the sound-wave icon. */
+@media (min-width: 861px) and (max-width: 1080px){
+  .wave{ display: none; }
+  .btn-get{ display: flex; }
+}
+/* Phones: headline first, the demo phone after it (like a normal landing page),
+   and Gomu sits beside the phone instead of on top of its buttons. */
+@media (max-width: 900px){
+  .hero-stage{ order: 0; padding: 40px 0 0; }
+  .hero-stage{ --hpw: min(240px, 62vw); }
+  .hero-stage .hgomu{ --w: 84px; left: calc(50% - var(--hpw) / 2 - 58px); bottom: 6%; }
+}
+@media (max-width: 860px){
+  .sstage{ --sp: min(250px, calc((100svh - 330px) * 9 / 19)); }
+  .phone.big{ --pw: var(--sp); }
+  .sstage .sgomu, .phone.big ~ .sgomu{ --w: 64px; left: auto; right: calc(50% - var(--sp) / 2 - 68px); bottom: 12%; }
+}
+/* Tall portrait screens that still get the desktop layout ("Request desktop
+   site" on a phone is ~980px wide and ~2000px tall, or an iPad held upright):
+   don't stretch sections to the screen height, and size the phones by width. */
+@media (min-width: 901px) and (max-aspect-ratio: 4/5){
+  .hero{ min-height: 0; padding: 150px 0 260px; }
+  .hero-stage{ min-height: 0; --hpw: min(340px, 34vw); }
+  /* How it works: stack it like on phones (phone on top, one step below),
+     but larger, so the tall screen is filled instead of half empty */
+  .story-grid{ grid-template-columns: 1fr; gap: 28px; padding-top: 90px; align-content: center; }
+  .sstage{ order: -1; }
+  .sstage{ --sp: min(400px, 42vw, calc((100svh - 420px) * 9 / 19)); }
+  .phone.big{ --pw: var(--sp); }
+  .sstage .sgomu, .phone.big ~ .sgomu{ --w: 120px; left: auto; right: calc(50% - var(--sp) / 2 - 130px); bottom: 8%; }
+  .srail{ display: none; }
+  .ssteps{ display: grid; gap: 0; }
+  .sstep{ grid-area: 1 / 1; display: block; opacity: 0; transition: opacity .35s; pointer-events: none; text-align: center; }
+  .sstep.on{ opacity: 1; pointer-events: auto; }
+  .sstep .sdot{ display: none; }
+  .sbody{ opacity: 1; margin: 0 auto; }
+  .sbody p{ margin: 0 auto; }
+  .slabel{ margin: 0 0 6px; }
+  .scount{ display: block; text-align: center; margin-top: 12px; color: var(--text-faint); }
+  .scount b{ color: var(--violet-deep); font-weight: 500; }
+}
