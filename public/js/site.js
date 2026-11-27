@@ -583,3 +583,24 @@ document.querySelectorAll('[data-demo]').forEach(row => {
   window.addEventListener('resize', update);
   update();
 })();
+
+/* phones: show the download bar once the hero is passed, hide it at the Get-the-app section */
+(function () {
+  const bar = document.querySelector('.mbar');
+  const hero = document.querySelector('.hero');
+  const get = document.getElementById('get');
+  if (!bar || !hero || !get) return;
+  const ua = navigator.userAgent || '';
+  const ios = /iPhone|iPad|iPod/i.test(ua) || (/Macintosh/i.test(ua) && navigator.maxTouchPoints > 1);
+  const small = bar.querySelector('small');
+  if (ios) small.textContent = 'On the App Store';
+  else if (/Android/i.test(ua)) small.textContent = 'On Google Play';
+  const update = () => {
+    const past = hero.getBoundingClientRect().bottom < 80;
+    const atGet = get.getBoundingClientRect().top < innerHeight;
+    bar.classList.toggle('show', past && !atGet);
+  };
+  window.addEventListener('scroll', update, { passive: true });
+  window.addEventListener('resize', update);
+  update();
+})();

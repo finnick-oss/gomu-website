@@ -253,7 +253,7 @@ h1.hero-title .jp-ruby{ position: relative; }
 /* ---------- hero phone: the app on a loop ---------- */
 /* iPhone frame: titanium body, slim bezel, side buttons */
 .hero-stage{ --hpw: min(300px, calc((100svh - 200px) * 9 / 19)); }
-.hero-phone{ --pw: var(--hpw); z-index: 2; }
+.hero-stage .phone.hero-phone{ --pw: var(--hpw); z-index: 2; }
 /* shared by the hero phone and the "How it works" phone */
 .iphone{
   position: relative; padding: 10px; border-radius: 54px;
@@ -1040,7 +1040,7 @@ table.glance-table td.tag{ color: var(--text-dim); background: none; font-size: 
 }
 @media (max-width: 860px){
   .sstage{ --sp: min(250px, calc((100svh - 330px) * 9 / 19)); }
-  .phone.big{ --pw: var(--sp); }
+  .sstage .phone.big{ --pw: var(--sp); }
   .sstage .sgomu, .phone.big ~ .sgomu{ --w: 64px; left: auto; right: calc(50% - var(--sp) / 2 - 68px); bottom: 12%; }
 }
 /* Tall portrait screens that still get the desktop layout ("Request desktop
@@ -1054,7 +1054,7 @@ table.glance-table td.tag{ color: var(--text-dim); background: none; font-size: 
   .story-grid{ grid-template-columns: 1fr; gap: 28px; padding-top: 90px; align-content: center; }
   .sstage{ order: -1; }
   .sstage{ --sp: min(400px, 42vw, calc((100svh - 420px) * 9 / 19)); }
-  .phone.big{ --pw: var(--sp); }
+  .sstage .phone.big{ --pw: var(--sp); }
   .sstage .sgomu, .phone.big ~ .sgomu{ --w: 120px; left: auto; right: calc(50% - var(--sp) / 2 - 130px); bottom: 8%; }
   .srail{ display: none; }
   .ssteps{ display: grid; gap: 0; }
@@ -1067,3 +1067,22 @@ table.glance-table td.tag{ color: var(--text-dim); background: none; font-size: 
   .scount{ display: block; text-align: center; margin-top: 12px; color: var(--text-faint); }
   .scount b{ color: var(--violet-deep); font-weight: 500; }
 }
+
+/* ---------- phones: sticky download bar ---------- */
+.mbar{ display: none; }
+@media (max-width: 860px){
+  .mbar{
+    position: fixed; z-index: 60; left: 12px; right: 12px; bottom: max(12px, env(safe-area-inset-bottom));
+    display: flex; align-items: center; gap: 12px; padding: 8px 8px 8px 12px; border-radius: 999px;
+    background: rgba(21,19,29,.94); color: #fff; -webkit-backdrop-filter: blur(12px); backdrop-filter: blur(12px);
+    border: 1.5px solid rgba(154,133,255,.55); box-shadow: 0 14px 34px -10px rgba(20,12,60,.55);
+    transform: translateY(140%); transition: transform .45s cubic-bezier(.22,1,.36,1);
+  }
+  .mbar.show{ transform: none; }
+  .mbar img{ width: 34px; height: 34px; flex-shrink: 0; }
+  .mbar-t{ flex: 1; min-width: 0; line-height: 1.2; }
+  .mbar-t b{ display: block; font-family: var(--display); font-size: 15px; font-weight: 700; }
+  .mbar-t small{ font-size: 12px; color: rgba(255,255,255,.62); }
+  .mbar-go{ padding: 11px 18px; border-radius: 999px; background: var(--violet); color: #fff; font-weight: 700; font-size: 14px; }
+}
+@media (prefers-reduced-motion: reduce){ .mbar{ transition: none; } }
