@@ -13,6 +13,23 @@
       "has": [{ "type": "header", "key": "user-agent", "value": ".*Android.*" }],
       "destination": "https://play.google.com/store/apps/details?id=com.theapplicationcompany.gomu",
       "permanent": false
+    },
+    {
+      "source": "/ig",
+      "has": [{ "type": "header", "key": "user-agent", "value": ".*(iPhone|iPad|iPod).*" }],
+      "destination": "https://apps.apple.com/app/id6814856077",
+      "permanent": false
+    },
+    {
+      "source": "/ig",
+      "has": [{ "type": "header", "key": "user-agent", "value": ".*Android.*" }],
+      "destination": "https://gomulearn.onelink.me/HRX5/ig",
+      "permanent": false
+    },
+    {
+      "source": "/ig",
+      "destination": "/get",
+      "permanent": false
     }
   ]
 }
