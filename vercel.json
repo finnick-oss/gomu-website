@@ -4,7 +4,7 @@
   "redirects": [
     {
       "source": "/get",
-      "has": [{ "type": "header", "key": "user-agent", "value": ".*(iPhone|iPad|iPod).*" }],
+      "has": [{ "type": "header", "key": "user-agent", "value": ".*(iPhone|iPad|iPod|CriOS|FxiOS|EdgiOS).*" }],
       "destination": "https://apps.apple.com/app/id6814856077",
       "permanent": false
     },
@@ -16,7 +16,7 @@
     },
     {
       "source": "/ig",
-      "has": [{ "type": "header", "key": "user-agent", "value": ".*(iPhone|iPad|iPod).*" }],
+      "has": [{ "type": "header", "key": "user-agent", "value": ".*(iPhone|iPad|iPod|CriOS|FxiOS|EdgiOS).*" }],
       "destination": "https://apps.apple.com/app/id6814856077",
       "permanent": false
     },

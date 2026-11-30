@@ -11,7 +11,12 @@
   // anything else → the download section of the home page.
   (function () {
     var ua = navigator.userAgent || '';
-    var ios = /iPhone|iPad|iPod/i.test(ua) || (/Macintosh/i.test(ua) && navigator.maxTouchPoints > 1);
+    var plat = navigator.platform || '';
+    var touch = navigator.maxTouchPoints > 0 || 'ontouchend' in document;
+    // iPhone/iPad, Chrome/Firefox/Edge on iOS, and iOS browsers set to
+    // "desktop site" (they claim to be a Mac but have a touch screen).
+    var ios = /iPhone|iPad|iPod|CriOS|FxiOS|EdgiOS/i.test(ua) || /iPhone|iPad|iPod/.test(plat)
+      || (/Mac/i.test(ua + plat) && touch);
     var url = ios ? 'https://apps.apple.com/app/id6814856077'
       : /Android/i.test(ua) ? 'https://play.google.com/store/apps/details?id=com.theapplicationcompany.gomu'
       : '/#get';
