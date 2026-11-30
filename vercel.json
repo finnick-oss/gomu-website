@@ -23,7 +23,7 @@
     {
       "source": "/ig",
       "has": [{ "type": "header", "key": "user-agent", "value": ".*Android.*" }],
-      "destination": "https://gomulearn.onelink.me/HRX5/ig",
+      "destination": "https://play.google.com/store/apps/details?id=com.theapplicationcompany.gomu&referrer=pid%3DSocial_instagram%26c%3Dbio",
       "permanent": false
     },
     {
