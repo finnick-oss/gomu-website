@@ -4,11 +4,24 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Gomu Refund Policy</title>
-<meta name="description" content="Refund policy for Gomu subscriptions, including the 7-day money-back guarantee.">
+<meta name="description" content="Refund policy for Gomu subscriptions, including the 30-day money-back program: 25 minutes a day for 30 days in a row.">
 <meta name="theme-color" content="#FCFBFF">
 <link rel="icon" href="/favicon.png">
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
 <link rel="stylesheet" href="/css/style.css?v=20261127180000">
+<style>
+.terms-cards{ display:grid; grid-template-columns:1fr 1fr; gap:16px; margin:0 0 48px; max-width:760px; }
+.terms-card{ background:var(--surface); border:1px solid var(--border); border-radius:16px; padding:20px; display:flex; flex-direction:column; gap:10px; }
+.terms-card.is-new{ border:1.5px solid var(--violet); }
+.terms-card .tc-when{ font-family:var(--mono); font-size:10.5px; text-transform:uppercase; letter-spacing:.12em; color:var(--text-faint); }
+.terms-card.is-new .tc-when{ color:var(--violet-deep); }
+.terms-card h3{ font-family:var(--display); font-weight:700; font-size:20px; letter-spacing:-.02em; margin:0; }
+.terms-card ul{ margin:0; padding-left:1.1em; font-size:14.5px; line-height:1.55; }
+.terms-card li{ margin-bottom:6px; }
+.terms-card .tc-note{ font-size:13px; color:var(--text-dim); border-top:1px solid var(--border); padding-top:10px; margin:auto 0 0; }
+.terms-card a.tc-more{ font-size:13.5px; font-weight:600; }
+@media (max-width:760px){ .terms-cards{ grid-template-columns:1fr; } }
+</style>
 </head>
 <body>
 
@@ -44,161 +57,148 @@
 
 <div class="doc-shell">
   <nav class="toc" aria-label="Sections">
-    <div class="eyebrow-toc">iPhone &amp; iPad</div>
+    <div class="eyebrow-toc">30-day program</div>
     <ol>
-      <li><a href="#ios-terms"><span class="num">01</span>Refund terms</a></li>
-      <li><a href="#ios-request"><span class="num">02</span>How to ask</a></li>
-      <li><a href="#ios-next"><span class="num">03</span>How you're paid back</a></li>
-      <li><a href="#ios-trial"><span class="num">04</span>Free trials</a></li>
-      <li><a href="#ios-cancel"><span class="num">05</span>Cancelling</a></li>
-      <li><a href="#ios-rights"><span class="num">06</span>Your rights</a></li>
-      <li><a href="#ios-contact"><span class="num">07</span>Contact</a></li>
-    </ol>
-    <div class="eyebrow-toc" style="margin-top:28px;">Android</div>
-    <ol>
-      <li><a href="#definitions"><span class="num">01</span>Definitions</a></li>
-      <li><a href="#scope"><span class="num">02</span>Scope and eligibility</a></li>
-      <li><a href="#practice"><span class="num">03</span>Daily practice requirement</a></li>
-      <li><a href="#request"><span class="num">04</span>Refund request procedure</a></li>
-      <li><a href="#determination"><span class="num">05</span>Verification and determination</a></li>
-      <li><a href="#amount"><span class="num">06</span>Refund amount and method</a></li>
-      <li><a href="#exclusions"><span class="num">07</span>Exclusions and disqualification</a></li>
-      <li><a href="#other"><span class="num">08</span>Cancellation, third-party refunds and statutory rights</a></li>
-      <li><a href="#amendments"><span class="num">09</span>Amendments</a></li>
-      <li><a href="#general"><span class="num">10</span>General</a></li>
-      <li><a href="#contact"><span class="num">11</span>Contact</a></li>
+      <li><a href="#program"><span class="num">01</span>The 30-day program</a></li>
+      <li><a href="#days"><span class="num">02</span>What counts as a day</a></li>
+      <li><a href="#deadline"><span class="num">03</span>When to ask</a></li>
+      <li><a href="#plans"><span class="num">04</span>Which payments</a></li>
+      <li><a href="#request"><span class="num">05</span>How to ask</a></li>
+      <li><a href="#payback"><span class="num">06</span>How you're paid back</a></li>
+      <li><a href="#exclusions"><span class="num">07</span>When there's no refund</a></li>
+      <li><a href="#once"><span class="num">08</span>Once per person</a></li>
+      <li><a href="#access"><span class="num">09</span>Premium and cancelling</a></li>
+      <li><a href="#before"><span class="num">10</span>Bought on or before 12 Dec</a></li>
+      <li><a href="#rights"><span class="num">11</span>Your rights</a></li>
+      <li><a href="#contact"><span class="num">12</span>Contact</a></li>
     </ol>
   </nav>
 
   <main class="doc-main">
     <div class="gloss"><span class="reading">へんきん</span></div>
     <h1>Refund Policy</h1>
-    <p class="lede">Gomu subscriptions are sold through the App Store on iPhone and iPad and through Google Play on Android, and each store handles refunds its own way, so each has its own policy below.</p>
-    <div class="pillbar platform-jump" style="margin:0 0 48px;">
-      <a class="pill" href="#ios">iPhone &amp; iPad (App Store)</a>
-      <a class="pill" href="#android">Android (Google Play)</a>
+    <p class="lede"><strong>100% money back if Gomu doesn't work for you.</strong> Complete the 30-day program, 25 minutes every day for 30 days in a row, and if you still don't understand more Japanese, we refund your full payment. Please read the details below.</p>
+    <div class="doc-stamp">Last updated <b>11 December 2026</b> · Applies to Gomu Premium bought in the app <b>after 12 December 2026</b> on iPhone, iPad (App Store) and Android (Google Play). Bought on or before 12 December 2026? See <a href="#before">section 10</a>.</div>
+
+    <div class="terms-cards" aria-label="Which terms apply to you">
+      <div class="terms-card is-new">
+        <div class="tc-when">Bought after 12 December 2026</div>
+        <h3>30-day program</h3>
+        <ul>
+          <li>Watch <strong>25+ minutes every day for 30 days in a row</strong>, from the day of your first payment.</li>
+          <li><strong>Skip a day and your streak breaks:</strong> no refund.</li>
+          <li>Ask after day 30, <strong>within 60 days</strong> of your first payment.</li>
+          <li>6-month and longer plans, first payment only.</li>
+        </ul>
+        <a class="tc-more" href="#program">Full terms ↓</a>
+        <p class="tc-note">Not a "try it and get your money back" offer.</p>
+      </div>
+      <div class="terms-card">
+        <div class="tc-when">Bought on or before 12 December 2026</div>
+        <h3>Earlier terms</h3>
+        <ul>
+          <li><strong>Android:</strong> 15+ minutes on each of the 7 days from your first payment, then ask by day 14.</li>
+          <li><strong>iPhone &amp; iPad:</strong> ask within 30 days of a payment. Paid back by PayPal.</li>
+          <li>6-month and longer plans.</li>
+        </ul>
+        <a class="tc-more" href="#before">Full terms ↓</a>
+        <p class="tc-note">Not a "try it and get your money back" offer.</p>
+      </div>
     </div>
 
-    <div id="ios" class="platform-block">
-    <h2 class="platform-title">Gomu for iPhone &amp; iPad</h2>
-    <div class="doc-stamp">Effective <b>3 December 2026</b> · Applies to Gomu subscriptions purchased through the Apple App Store</div>
-    <p class="lede">In short: on 6-month and longer plans, if Gomu isn't for you, you can ask for a full refund within 30 days of your payment. Just tap Settings → Contact support in the app and choose "Refund". We pay you back by PayPal. You can cancel anytime.</p>
-
-    <section id="ios-terms">
-      <h2><span class="num">01</span>Refund terms</h2>
-      <p>You can ask for a full refund of a payment when both of these are true:</p>
-      <p>(a) the subscription is on a plan of <strong>six (6) months or longer</strong>. Weekly and other shorter plans are not included; and<br>(b) you ask <strong>within thirty (30) days</strong> of that payment, counting the day you were charged as day 1.</p>
-      <p>Only the payment you ask about is covered, and each payment can be refunded once. Requests that are part of a pattern of repeated purchases and refunds are not covered.</p>
+    <section id="program">
+      <h2><span class="num">01</span>The 30-day program</h2>
+      <p>You can get a full refund <strong>ONLY</strong> if you complete the 30-day program and Gomu still didn't help you understand more Japanese.</p>
+      <p class="callout"><strong>This is not a free trial or a "try it and get your money back" offer.</strong> Opening the app to check its features and then asking for a refund is not covered. The refund is for people who genuinely follow the full program for 30 days and still don't see results.</p>
+      <ul>
+        <li>Completing the program means <strong>30 days in a row</strong>, starting on the day of your first payment, each with <strong>at least 25 minutes</strong> of clips watched in Gomu.</li>
+        <li><strong>If you skip a day, your streak breaks and you won't get a refund.</strong> A day with less than 25 minutes (or none) counts as skipped, and a missed day can't be made up later.</li>
+        <li>Day 1 is the day of your first payment, and day 30 is the 29th day after it.</li>
+      </ul>
     </section>
 
-    <section id="ios-request">
-      <h2><span class="num">02</span>How to ask</h2>
-      <p>Open Gomu and sign in to the account with the subscription. Go to Profile, then Settings, then <strong>Contact support</strong>, choose "Refund", and include the email address of your PayPal account. You can also email <a href="mailto:anvelopers368@gmail.com">anvelopers368@gmail.com</a> from your account's email address with your PayPal email.</p>
+    <section id="days">
+      <h2><span class="num">02</span>What counts as a day</h2>
+      <ul>
+        <li>A practice day is a day with at least 25 minutes of clips <strong>actually playing</strong> in the Gomu app while you're signed in to your account. Saving words, reviewing flashcards or having the app open without a clip playing doesn't count.</li>
+        <li>Watching more than 25 minutes on one day still counts as one day. Extra minutes can't be moved to another day.</li>
+        <li>Days are counted in UTC (in India, from 5:30 a.m. to 5:29 a.m. the next morning). Watch time is counted as our servers receive it, so use the app while online.</li>
+      </ul>
     </section>
 
-    <section id="ios-next">
-      <h2><span class="num">03</span>How you're paid back</h2>
-      <p>We check your request and reply by email. Approved refunds are the full amount of the payment and are sent to your PayPal account. If we need more information, such as your PayPal email or which payment you mean, we'll ask you by email.</p>
+    <section id="deadline">
+      <h2><span class="num">03</span>When to ask</h2>
+      <p>Ask for your refund after you finish day 30 and <strong>WITHIN 60 days</strong> of your first payment (the day you were charged is day 1).</p>
     </section>
 
-    <section id="ios-trial">
-      <h2><span class="num">04</span>Free trials</h2>
-      <p>Nothing is charged during a free trial, so there's nothing to refund. Cancel at least 24 hours before the trial ends and you won't be charged. The 30 days count from the first payment, charged when the trial ends.</p>
-    </section>
-
-    <section id="ios-cancel">
-      <h2><span class="num">05</span>Cancelling</h2>
-      <p>A refund doesn't cancel your subscription: to stop it renewing, cancel it in the Settings app on your iPhone or iPad (tap your name, then Subscriptions, then Gomu), or at <a href="https://apps.apple.com/account/subscriptions" rel="noopener">apps.apple.com/account/subscriptions</a>. You can cancel anytime. Deleting the app or your Gomu account doesn't cancel the subscription.</p>
-    </section>
-
-    <section id="ios-rights">
-      <h2><span class="num">06</span>Your rights</h2>
-      <p>Nothing in this policy limits any rights you have under the consumer laws of your country.</p>
-    </section>
-
-    <section id="ios-contact">
-      <h2><span class="num">07</span>Contact</h2>
-      <p>Questions about a refund? In the app go to Profile, then Settings, then Contact support and choose "Refund", or email <a href="mailto:anvelopers368@gmail.com">anvelopers368@gmail.com</a>.</p>
-    </section>
-    </div>
-
-    <div id="android" class="platform-block">
-    <h2 class="platform-title">Gomu for Android</h2>
-    <div class="doc-stamp">Effective <b>1 November 2026</b> · Applies to Gomu subscriptions purchased through Google Play</div>
-    <p class="lede">This Refund Policy (the "Policy") sets out the terms and conditions on which Gomu ("Gomu", "we", "us" or "our") will refund payments made for a Gomu Premium subscription, including the terms of the commitment displayed in the Gomu application as "7-day money-back guarantee" and "Try it risk-free" (the "7-Day Money-Back Guarantee"), which is offered only on plans of six (6) months or longer. In short: watch clips in the app for at least fifteen (15) minutes on each of the seven (7) days starting on the day of your first payment, then ask for your refund within the following week. Renewals are not covered. By purchasing a Gomu Premium subscription, you acknowledge that you have read and agree to this Policy.</p>
-
-    <section id="definitions">
-      <h2><span class="num">01</span>Definitions</h2>
-      <p>1.1 In this Policy, unless the context requires otherwise: "Account" means the Gomu user account, identified by its email address, to which a Subscription is linked; "Application" means the official Gomu mobile application as distributed by us; "Subscription" means a Gomu Premium subscription purchased within the Application on any plan offered by us from time to time, including any plan that begins with a free trial and any plan offered at a discounted or introductory price; "Payment" means an amount actually charged to you for a Subscription, including the first amount charged when a free trial ends and any renewal; "First Payment" means the first Payment charged for a Subscription, being the amount charged when you purchase it or, where it begins with a free trial, the amount charged when the free trial ends, and not any renewal or later Payment; "Day" means a calendar day in Coordinated Universal Time (UTC), being, for users in India, the period from 5:30 a.m. Indian Standard Time on one date to 5:29:59 a.m. Indian Standard Time on the following date; "Practice Days" means the seven (7) consecutive Days beginning with and including the Day on which the First Payment was charged, such that Day 1 is the Day of the First Payment and Day 7 is the sixth Day after it; "Watch Time" means the time during which video clips are actively playing within the Application while you are signed in to your Account, as measured by the Application and stored on our servers; "Qualifying Day" means a Day on which at least fifteen (15) minutes (nine hundred (900) seconds) of Watch Time are recorded against your Account; and "Request Window" means the period beginning immediately after the end of Day 7 and ending at the end of Day 14, being the thirteenth Day after the Day of the First Payment.</p>
-      <p>1.2 Headings are for convenience only and do not affect interpretation. Words in the singular include the plural and vice versa. "Including" means "including without limitation".</p>
-    </section>
-
-    <section id="scope">
-      <h2><span class="num">02</span>Scope and eligibility</h2>
-      <p>2.1 The 7-Day Money-Back Guarantee applies only to a Subscription on a plan with a billing period of six (6) months or longer, such as the 6-month plan, purchased within the Application through Google Play while the Application displayed the 7-Day Money-Back Guarantee for that plan. It does not apply to weekly, monthly or other plans with a billing period shorter than six (6) months, and the Application does not display it for them.</p>
-      <p>2.2 Under the 7-Day Money-Back Guarantee, you may obtain a full refund of the First Payment for that Subscription if (a) every one of the seven (7) Practice Days is a Qualifying Day, as set out in section 3, and (b) your request is received within the Request Window, as set out in section 4. Only the First Payment is covered: renewals and any later Payments are not refundable under the 7-Day Money-Back Guarantee. You do not need to explain why you are requesting a refund.</p>
-      <p>2.3 If your Subscription began with a free trial, nothing is charged during the free trial and there is nothing to refund. The Practice Days run from the First Payment, charged when the free trial ends. If you cancel before the end of the free trial, you will not be charged.</p>
-      <p>2.4 Throughout the Practice Days you must be signed in to your Account in the Application, so that Watch Time can be recorded against your Account.</p>
-      <p>2.5 Subscriptions purchased through the Apple App Store, where offered, are billed and refunded by Apple under Apple's own policies, and we are unable to issue refunds for them. The 7-Day Money-Back Guarantee does not apply to them; see the <a href="#ios">iPhone &amp; iPad policy</a> above.</p>
-    </section>
-
-    <section id="practice">
-      <h2><span class="num">03</span>Daily practice requirement</h2>
-      <p>3.1 To be entitled to a refund, <strong>every one of the seven (7) Practice Days must be a Qualifying Day</strong>, meaning that at least fifteen (15) minutes of Watch Time must be recorded against your Account on each and every Day from Day 1 to Day 7 inclusive. If any single Practice Day is not a Qualifying Day, no refund is payable under the 7-Day Money-Back Guarantee.</p>
-      <p>3.2 Only Watch Time counts. Time spent saving words, reviewing flashcards, using the dictionary, completing quizzes or otherwise having the Application open without a clip actively playing does not count towards the fifteen (15) minutes. Watch Time recorded on one Day cannot be carried forward or backward to any other Day, so that Watch Time in excess of fifteen (15) minutes on a Day does not make up for a shortfall on another Day.</p>
-      <p>3.3 Watch Time is recorded only while your device is connected to the internet and the Application is able to transmit it to our servers. Watch Time that is not received by our servers for any reason, including loss of connectivity, device or network faults, use of the Application while signed out, or use of an unofficial or modified version of the Application, will not be counted. Our server records of Watch Time are the sole and conclusive basis for determining whether a Day is a Qualifying Day, save in the case of manifest error on our part.</p>
-      <p>3.4 Watch Time must result from your own genuine use of the Application by actually watching clips. Watch Time generated by automated means, scripts, emulators used to simulate use, unattended or looped playback, modification of the Application, interference with the data the Application sends, or any other artificial means does not count and may result in disqualification under section 7.</p>
+    <section id="plans">
+      <h2><span class="num">04</span>Which payments</h2>
+      <ul>
+        <li>The program applies <strong>ONLY</strong> to plans of <strong>6 months or longer</strong>. Weekly, monthly and other shorter plans are not included, and the app doesn't show the program for them.</li>
+        <li>It covers <strong>ONLY your first payment</strong>. Renewals and any later payments are not refundable.</li>
+        <li>Free trials: nothing is charged during a free trial, so there's nothing to refund. The program and the 60 days start on your first payment, charged when the trial ends.</li>
+      </ul>
     </section>
 
     <section id="request">
-      <h2><span class="num">04</span>Refund request procedure</h2>
-      <p>4.1 Refunds are not issued automatically. Your request must be received within the Request Window, that is, after the end of Day 7 and no later than the end of Day 14. A request received before the end of Day 7 will be treated as received at the start of the Request Window. A request received after the end of the Request Window will not be accepted.</p>
-      <p>4.2 You may request a refund in the Application, while signed in to your Account, by tapping Profile, then Settings, then Contact support, choosing "Refund" and sending your request, or by email to <a href="mailto:anvelopers368@gmail.com">anvelopers368@gmail.com</a>. A request made in the Application is linked to your Account automatically; we may ask you for the Google Play order number of the First Payment if we need it to find it. An email request should be sent from the email address of your Account where possible and must include (a) the email address of your Account and (b) the Google Play order number of the First Payment, which begins with "GPA." and appears on the receipt sent to you by Google Play and in the Payments &amp; subscriptions section of Google Play.</p>
-      <p>4.3 If we cannot match a request to a Payment, we may ask you for further information. If you do not provide the information requested within fourteen (14) days of our request, we may close your request without a refund.</p>
+      <h2><span class="num">05</span>How to ask</h2>
+      <p>Open Gomu, sign in to the account with the subscription, and go to Profile, then Settings, then <strong>Contact support</strong>, and choose "Refund". You can also email <a href="mailto:anvelopers368@gmail.com">anvelopers368@gmail.com</a> from your account's email address. We check your practice days and reply by email within 3 working days.</p>
     </section>
 
-    <section id="determination">
-      <h2><span class="num">05</span>Verification and determination</h2>
-      <p>5.1 On receiving a valid request, we will review your Subscription, your Account and the Watch Time recorded for each of the Practice Days, and will notify you of our decision by email, normally within three (3) working days of the later of our receiving your request and the start of the Request Window.</p>
-      <p>5.2 If all conditions of this Policy are met, we will issue the refund described in section 6. If any condition is not met, we will tell you which condition was not met, including, where applicable, the Practice Days that were not Qualifying Days.</p>
-      <p>5.3 Our determination is made on the basis of the records described in section 3.3. Nothing in this section limits any right you have under applicable law to dispute a determination.</p>
-    </section>
-
-    <section id="amount">
-      <h2><span class="num">06</span>Refund amount and method</h2>
-      <p>6.1 A refund under the 7-Day Money-Back Guarantee is one hundred per cent (100%) of the First Payment, being the amount you were actually charged, after any discount or introductory price and inclusive of any taxes collected by Google Play on the First Payment.</p>
-      <p>6.2 Refunds are issued only through Google Play, to the payment method used for the First Payment. Google Play notifies you by email when the refund is made. We do not issue refunds in cash, by bank transfer, as store credit or as gift cards. The time taken for a refund to appear depends on Google Play and on your bank or payment provider and is outside our control.</p>
-      <p>6.3 When the First Payment is refunded, the Subscription to which it relates ends and access to Premium features is removed from your Account. Your saved words, review history and other learning data are not deleted by reason of the refund and remain in your Account unless you delete your Account. Renewals and any later Payments are not covered by the 7-Day Money-Back Guarantee, including a renewal charged before a refund of the First Payment is processed. You may cancel your Subscription at any time to prevent future renewals.</p>
+    <section id="payback">
+      <h2><span class="num">06</span>How you're paid back</h2>
+      <p>Approved refunds are <strong>100% of your first payment</strong>, and are sent within 7 days of approval.</p>
+      <ul>
+        <li id="ios" style="scroll-margin-top:120px"><strong>iPhone &amp; iPad (App Store):</strong> Apple doesn't let us refund App Store payments ourselves, so we refund you by <strong>PayPal</strong>. Include the email address of your PayPal account in your request. No PayPal account? You can give a friend's or family member's PayPal email.</li>
+        <li id="android" style="scroll-margin-top:120px"><strong>Android (Google Play):</strong> we refund through Google Play, to the payment method you paid with. Google Play emails you when it's done.</li>
+      </ul>
     </section>
 
     <section id="exclusions">
-      <h2><span class="num">07</span>Exclusions and disqualification</h2>
-      <p>7.1 No refund is payable under the 7-Day Money-Back Guarantee where: (a) any of the seven (7) Practice Days is not a Qualifying Day; (b) the request is not received within the Request Window; (c) the Subscription was not purchased within the Application through Google Play, is on a plan with a billing period shorter than six (6) months, or was purchased while the Application did not display the 7-Day Money-Back Guarantee; (d) any Watch Time relied on was generated in breach of section 3.4; (e) the First Payment has already been refunded, charged back or reversed by Google Play, your bank or your payment provider, or a dispute or chargeback is pending; (f) you deleted your Account before we completed our review, as deletion permanently removes the records needed to verify the daily practice requirement; or (g) the Subscription was obtained or used in breach of our terms, or the request forms part of a pattern of repeated purchases and refunds, including by using multiple Accounts, Google accounts or payment methods, that abuses the 7-Day Money-Back Guarantee; or (h) the Payment for which a refund is requested is a renewal or any other Payment that is not the First Payment of the Subscription.</p>
-      <p>7.2 Where we reasonably believe that section 7.1(d) or 7.1(g) applies, we may refuse the request and may suspend the Account concerned, without prejudice to any other right we have. A Payment can be refunded only once.</p>
+      <h2><span class="num">07</span>When there's no refund</h2>
+      <ul>
+        <li>Any of the 30 days in a row with less than 25 minutes, or a request after the 60 days.</li>
+        <li>Asking for a refund after only trying the app or checking its features, before completing the 30-day program.</li>
+        <li>Watch time that isn't real watching: clips left looping unattended, automated or modified apps, or anything else that fakes use. Please don't use this policy to get Gomu for free.</li>
+        <li>You deleted your Gomu account. Deleting it removes the records we need to check your practice days.</li>
+        <li>The payment was already refunded by Apple, Google, your bank or a chargeback, or a dispute is open.</li>
+      </ul>
     </section>
 
-    <section id="other">
-      <h2><span class="num">08</span>Cancellation, third-party refunds and statutory rights</h2>
-      <p>8.1 You may cancel your Subscription at any time in Google Play under Payments &amp; subscriptions. On cancellation, you will retain access to Premium features until the end of the period for which you have already paid and will not be charged again. Cancellation does not of itself entitle you to a refund of any amount already paid, save as provided in this Policy or required by law.</p>
-      <p>8.2 Google Play operates its own refund policy for purchases made through it, under which you may in certain circumstances request a refund directly from Google. Any refund granted by Google is governed by Google's policy, and a Payment refunded by Google cannot be refunded again under this Policy.</p>
-      <p>8.3 Nothing in this Policy excludes or limits any right or remedy you have under the consumer protection laws that apply to you, including, in India, the Consumer Protection Act, 2019 and the rules made under it. Where such law gives you a right to a refund in circumstances not described in this Policy, that right is unaffected.</p>
+    <section id="once">
+      <h2><span class="num">08</span>Once per person</h2>
+      <p>A refund is given <strong>ONCE</strong> per person. Several Gomu accounts on the same device, the same App Store or Google Play account, or similar email addresses count as the same person.</p>
     </section>
 
-    <section id="amendments">
-      <h2><span class="num">09</span>Amendments</h2>
-      <p>9.1 We may amend this Policy from time to time. The amended Policy takes effect from the effective date shown at the top of this page. An amendment will not reduce the rights that applied to a Subscription when it was purchased, and each Subscription remains governed by the version of this Policy in force when it was purchased.</p>
+    <section id="access">
+      <h2><span class="num">09</span>Premium and cancelling</h2>
+      <ul>
+        <li>Your Premium access ends as soon as your refund is processed. Your saved words and history stay in your account.</li>
+        <li>A refund doesn't cancel your subscription. Cancel it yourself so it doesn't renew: on iPhone or iPad in the Settings app (tap your name, then Subscriptions, then Gomu) or at <a href="https://apps.apple.com/account/subscriptions" rel="noopener">apps.apple.com/account/subscriptions</a>; on Android in Google Play under Payments &amp; subscriptions. Deleting the app doesn't cancel it.</li>
+        <li>Subscriptions bought on or before 12 December 2026 keep the earlier terms in <a href="#before">section 10</a>.</li>
+      </ul>
     </section>
 
-    <section id="general">
-      <h2><span class="num">10</span>General</h2>
-      <p>10.1 If any provision of this Policy is held to be invalid or unenforceable, that provision shall be enforced to the maximum extent permissible and the remaining provisions shall continue in full force and effect. Our failure to enforce any provision of this Policy shall not constitute a waiver of that provision. This Policy should be read together with our Privacy Policy, which explains how we handle the data, including Watch Time, used to verify the daily practice requirement.</p>
+    <section id="before">
+      <h2><span class="num">10</span>Bought on or before 12 December 2026</h2>
+      <p>The 30-day program applies to subscriptions bought after 12 December 2026. If you bought on or before 12 December 2026, these earlier terms apply instead:</p>
+      <ul>
+        <li id="before-android"><strong>Android (Google Play), 7-day money-back guarantee:</strong> on plans of 6 months or longer, watch clips for at least 15 minutes on each of the 7 days starting with the day of your first payment, then ask for your refund by day 14. Only the first payment is covered, not renewals. Refunds go through Google Play.</li>
+        <li id="before-ios"><strong>iPhone &amp; iPad (App Store):</strong> on plans of 6 months or longer, you can ask for a full refund within 30 days of a payment, counting the day you were charged as day 1. We pay you back by PayPal.</li>
+      </ul>
+      <p class="callout"><strong>These terms are not a "try it and get your money back" offer.</strong> Opening the app to check its features and then asking for a refund is not covered, on Android or on iPhone &amp; iPad. Refunds are for people who genuinely used Gomu as described above and still didn't see results.</p>
+      <p>You ask the same way, through Contact support in the app (section 05).</p>
+    </section>
+
+    <section id="rights">
+      <h2><span class="num">11</span>Your rights</h2>
+      <p>Nothing in this policy limits any rights you have under the consumer laws of your country, including, in India, the Consumer Protection Act, 2019. Apple and Google also run their own refund policies for purchases made through them.</p>
     </section>
 
     <section id="contact">
-      <h2><span class="num">11</span>Contact</h2>
-      <p>11.1 Refund requests may be made in the Application through Contact support or by email under section 4.2. Any question about this Policy should be sent through Contact support or to <a href="mailto:anvelopers368@gmail.com">anvelopers368@gmail.com</a>.</p>
+      <h2><span class="num">12</span>Contact</h2>
+      <p>Questions about a refund? In the app go to Profile, then Settings, then Contact support and choose "Refund", or email <a href="mailto:anvelopers368@gmail.com">anvelopers368@gmail.com</a>.</p>
     </section>
-    </div>
   </main>
 </div>
 

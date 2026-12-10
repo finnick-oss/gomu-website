@@ -167,7 +167,7 @@
 
     <div id="android" class="platform-block">
     <h2 class="platform-title">Gomu for Android</h2>
-    <div class="doc-stamp">Effective <b>November 1, 2026</b> · Applies to the Gomu app from Google Play</div>
+    <div class="doc-stamp">Effective <b>December 11, 2026</b> (updated) · Applies to the Gomu app from Google Play</div>
 
     <div class="glance">
       <div class="glance-head">At a glance — data we collect</div>
@@ -182,7 +182,7 @@
             <tr><td class="dtype">Feedback &amp; support</td><td class="tag">Text you submit via the app, and Contact support messages with the reason you pick</td><td class="tag">Improving Gomu, replying to you by email</td></tr>
             <tr><td class="dtype">Purchases</td><td class="tag">Subscription status, plan, trial dates (no card details)</td><td class="tag">Unlocking Premium, restoring purchases</td></tr>
             <tr><td class="dtype">Usage &amp; diagnostics</td><td class="tag">Screens viewed, taps, session recordings with text fields hidden, device model and OS</td><td class="tag">Finding bugs and improving the app</td></tr>
-            <tr><td class="dtype">Ad measurement</td><td class="tag">Install, onboarding progress, sign-up, trial and purchase events; device advertising ID where you allow it</td><td class="tag">Measuring which of our ads brought you to Gomu</td></tr>
+            <tr><td class="dtype">Ad measurement</td><td class="tag">Install, onboarding progress, sign-up, trial, purchase and renewal events; device advertising ID where you allow it; for purchases, your email address in hashed (scrambled) form</td><td class="tag">Measuring which of our ads brought you to Gomu</td></tr>
           </tbody>
         </table>
       </div>
@@ -197,16 +197,16 @@
         <li><strong>Onboarding answers</strong> — your JLPT level, why you're learning, the challenges you picked, and your daily time goal.</li>
         <li><strong>Saved vocabulary</strong> — words you tap and save from clips, and your review history for each one.</li>
         <li><strong>Watch history</strong> — which clips you've watched, so we don't repeat them and can compute your stats. Your phone also remembers which clips have already been on screen, so they aren't shown again soon; that list stays on your device.</li>
-        <li><strong>Daily activity</strong> — the dates you used the app and how many minutes of clips you watched each day, used to calculate your streak and daily goal, and to check whether a refund request meets the daily practice requirement of the 7-Day Money-Back Guarantee (see our <a href="/refund">Refund Policy</a>).</li>
+        <li><strong>Daily activity</strong> — the dates you used the app and how many minutes of clips you watched each day, used to calculate your streak and daily goal, and to check whether a refund request meets the refund terms (for subscriptions bought after 12 December 2026, 25 minutes a day for 30 days in a row; before that, 15 minutes a day for 7 days on Android) (see our <a href="/refund">Refund Policy</a>).</li>
         <li><strong>Achievements</strong> — badges you've unlocked.</li>
         <li><strong>Settings</strong> — in-app preferences such as playback and notification settings.</li>
         <li><strong>Feedback</strong> — any message you submit through the feedback form in your profile.</li>
-        <li><strong>Support messages</strong> — when you use Profile → Settings → Contact support: the reason you pick, your message, your account email and your device platform (Android or iOS), so our team can reply to you by email.</li>
+        <li><strong>Support messages</strong> — when you use Profile → Settings → Contact support: the reason you pick, your message, your account email and your device platform (Android or iOS), so our team can reply to you by email. If you contact support because you can't sign in, the message also includes this phone's subscription status (plan, dates and store) so we can find your purchase.</li>
       </ul>
       <p>We also collect some data automatically:</p>
       <ul>
         <li><strong>Usage and diagnostics</strong> — which screens you open and what you tap, plus recordings of app sessions, so we can see where the app is confusing or broken. Every text field (such as your email, password and feedback) is hidden in these recordings. Device details such as model, operating system and app version come along with them.</li>
-        <li><strong>Ad measurement events</strong> — when you install and open the app, how far you get through onboarding, and whether you sign up, start a trial or subscribe. These are linked to a random Gomu account ID, never your name or email.</li>
+        <li><strong>Ad measurement events</strong> — when you install and open the app, how far you get through onboarding, and whether you sign up, start a trial, subscribe or renew. App events are linked to a random Gomu account ID. For trials, purchases and renewals, our subscription provider RevenueCat reports the event to Meta from its servers, together with your advertising ID, Meta's app-install ID, your IP address and device details, and — if you're signed in — your email address in hashed form. Hashing turns your email into a one-way code; Meta uses it only to match the purchase to an ad you saw and can't read the email from it.</li>
         <li><strong>Advertising ID</strong> — your device's advertising identifier, used to tell whether you arrived from one of our ads. On iOS we only access it if you allow tracking when asked; on Android you can reset or delete it at any time in your device settings.</li>
       </ul>
       <p class="dim">We do not collect your precise location, contacts, photos, or microphone/camera data — Gomu doesn't request access to any of these.</p>
@@ -215,11 +215,11 @@
     <section id="use">
       <h2><span class="num">02</span>How we use it</h2>
       <p>We use your data to run and improve Gomu: personalizing your feed by JLPT level, scheduling your vocabulary reviews, tracking streaks and achievements, keeping your account signed in and synced, handling your subscription, reading feedback you send us, and understanding how people use the app so we can fix problems.</p>
-      <p>We advertise Gomu on Facebook, Instagram and TikTok. To know which ads work, we report installs and key in-app steps (finishing onboarding, signing up, starting a trial, subscribing) back to Meta and TikTok, and to our attribution provider AppsFlyer. This measures our own ad campaigns.</p>
+      <p>We advertise Gomu on Facebook, Instagram and TikTok. To know which ads work, we report installs and key in-app steps (finishing onboarding, signing up, starting a trial, subscribing, renewing) back to Meta and TikTok (for trials and purchases, Meta receives these from RevenueCat's servers). This measures our own ad campaigns.</p>
       <div class="pillbar" style="margin-bottom:14px;">
         <span class="pill">No ads inside Gomu</span>
         <span class="pill">No data sold</span>
-        <span class="pill">No name or email shared with ad networks</span>
+        <span class="pill">No name shared with ad networks · email only in hashed form, for ad measurement</span>
       </div>
       <p class="dim">Gomu shows no ads in the app. On iOS you can decline tracking when the app asks, or later in Settings → Privacy &amp; Security → Tracking; ad measurement then relies only on Apple's privacy-preserving reports. On Android you can reset or delete your advertising ID in Settings → Privacy → Ads.</p>
     </section>
@@ -230,10 +230,9 @@
       <ul>
         <li><strong>Supabase</strong> — hosts our database and handles account authentication.</li>
         <li><strong>Google</strong> — only if you use Sign in with Google, to verify your identity when you sign in.</li>
-        <li><strong>RevenueCat</strong> — manages subscriptions bought through the App Store or Google Play. Payments themselves are handled by Apple or Google; we never see your card details.</li>
+        <li><strong>RevenueCat</strong> — manages subscriptions bought through the App Store or Google Play. Payments themselves are handled by Apple or Google; we never see your card details. With our Meta integration, RevenueCat also sends trial, purchase and renewal events to Meta, with your advertising ID, Meta's app-install ID, IP address and device details, and your hashed email if you're signed in.</li>
         <li><strong>PostHog</strong> — product analytics and session recordings (with text fields hidden), to understand how the app is used and fix problems.</li>
-        <li><strong>Meta (Facebook, Instagram)</strong> and <strong>TikTok</strong> — receive the ad measurement events and advertising ID described above, to measure our ad campaigns. Their use of this data is covered by <a href="https://www.facebook.com/privacy/policy/" target="_blank" rel="noopener">Meta's Privacy Policy</a> and <a href="https://www.tiktok.com/legal/privacy-policy" target="_blank" rel="noopener">TikTok's Privacy Policy</a>.</li>
-        <li><strong>AppsFlyer</strong> — our mobile attribution provider. Receives the same ad measurement events, your Gomu account ID and the advertising ID, to work out which campaign an install came from. Covered by <a href="https://www.appsflyer.com/legal/privacy-policy/" target="_blank" rel="noopener">AppsFlyer's Privacy Policy</a>.</li>
+        <li><strong>Meta (Facebook, Instagram)</strong> and <strong>TikTok</strong> — receive the ad measurement events and advertising ID described above (Meta also receives your hashed email, from RevenueCat), to measure our ad campaigns. Their use of this data is covered by <a href="https://www.facebook.com/privacy/policy/" target="_blank" rel="noopener">Meta's Privacy Policy</a> and <a href="https://www.tiktok.com/legal/privacy-policy" target="_blank" rel="noopener">TikTok's Privacy Policy</a>.</li>
       </ul>
       <p>We may also disclose data if required by law, or to protect the rights, safety, or property of Gomu or our users.</p>
     </section>
